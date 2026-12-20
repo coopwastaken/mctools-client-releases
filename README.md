@@ -22,7 +22,7 @@ MCTools Client does not include Minecraft and never downloads it. It runs **your
 1. Download `MCTools-Client-Setup.exe` with the link above.
 2. Open it. Windows will probably show a blue **"Windows protected your PC"** box, because the installer isn't code-signed yet. Click **More info**, then **Run anyway**.
 3. Follow the installer. It installs for your Windows user only, needs no admin rights, and adds a desktop and Start menu shortcut.
-4. Open **MCTools Client** and press **Play**. The first time, it makes its own copy of your installed Minecraft to run with the client (your normal game isn't changed).
+4. Open **MCTools Client**. The first time, the big button on Home says **Prepare**: it makes the client's own copy of your installed Minecraft, which takes a minute or two. Your normal game isn't changed. Then press **Play**.
 
 To uninstall, use **Settings > Apps > Installed apps > MCTools Client > Uninstall**. It asks before deleting your settings. Your worlds, the game itself and your clips are never touched.
 
